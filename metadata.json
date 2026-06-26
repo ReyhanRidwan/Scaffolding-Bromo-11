@@ -1,0 +1,8 @@
+{
+  "name": "Scaffolding Bromo 11 Surabaya",
+  "description": "Jasa Sewa Scaffolding / Rental Steger Besi Premium di Surabaya, Sidoarjo, Gresik, Mojokerto, Lamongan, Pasuruan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
